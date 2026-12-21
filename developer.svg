@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="164" viewBox="0 0 1200 164">
+
+<defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#091329"/>
+        <stop offset="1" stop-color="#050b1a"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+        <path d="M40 0H0V40" fill="none" stroke="#3b82f6" stroke-opacity="0.08"/>
+    </pattern>
+</defs>
+
+<!-- Background (same look as the main banner and languages strip) -->
+<rect width="1200" height="164" fill="url(#bg)"/>
+<rect width="1200" height="164" fill="url(#grid)"/>
+
+<!-- Same pill pattern as languages.svg: a group sets "color", the rect and text borrow it with currentColor.
+     Row 1 (AI) sits at y=28, row 2 (Data tools) at y=92. Each row is centered in the 1200 width. -->
+<g font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">
+
+    <!-- Row 1: AI work -->
+    <g color="#a78bfa">
+        <rect x="142" y="28" width="92" height="44" rx="22" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.7"/>
+        <text x="188" y="56" fill="currentColor">LLMs</text>
+    </g>
+
+    <g color="#60a5fa">
+        <rect x="254" y="28" width="84" height="44" rx="22" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.7"/>
+        <text x="296" y="56" fill="currentColor">RAG</text>
+    </g>
+
+    <g color="#e0b84a">
+        <rect x="358" y="28" width="220" height="44" rx="22" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.7"/>
+        <text x="468" y="56" fill="currentColor">Prompt Engineering</text>
+    </g>
+
+    <g color="#22d3ee">
+        <rect x="598" y="28" width="236" height="44" rx="22" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.7"/>
+        <text x="716" y="56" fill="currentColor">AI Agent Evaluation</text>
+    </g>
+
+    <g color="#f472b6">
+        <rect x="854" y="28" width="204" height="44" rx="22" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.7"/>
+        <text x="956" y="56" fill="currentColor">Machine Learning</text>
+    </g>
+
+    <!-- Row 2: Data tools -->
+    <g color="#4ade80">
+        <rect x="358" y="92" width="128" height="44" rx="22" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.7"/>
+        <text x="422" y="120" fill="currentColor">MongoDB</text>
+    </g>
+
+    <g color="#3b82f6">
+        <rect x="506" y="92" width="112" height="44" rx="22" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.7"/>
+        <text x="562" y="120" fill="currentColor">Pandas</text>
+    </g>
+
+    <g color="#f97316">
+        <rect x="638" y="92" width="204" height="44" rx="22" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.7"/>
+        <text x="740" y="120" fill="currentColor">Jupyter Notebook</text>
+    </g>
+
+</g>
+
+</svg>
