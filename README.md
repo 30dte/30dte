@@ -13,5 +13,6 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 ![Banner](banner.svg)
+![Languages](languages.svg)
 
 ## Hi there 👋
