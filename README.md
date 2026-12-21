@@ -14,5 +14,6 @@ Here are some ideas to get you started:
 -->
 ![Banner](banner.svg)
 ![Languages](languages.svg)
+![Developer](devtools.svg)
 
 ## Hi there 👋
